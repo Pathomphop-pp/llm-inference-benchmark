@@ -1,0 +1,4 @@
+__pycache__/
+results/raw/*.log
+results/raw/lm_eval_*/
+.pytest_cache/
