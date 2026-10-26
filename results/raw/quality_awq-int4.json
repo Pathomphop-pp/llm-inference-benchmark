@@ -1,0 +1,7 @@
+{
+  "config": "awq-int4",
+  "scores": {
+    "gsm8k strict-match": 0.116,
+    "gsm8k flexible-extract": 0.608
+  }
+}

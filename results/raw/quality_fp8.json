@@ -1,0 +1,7 @@
+{
+  "config": "fp8",
+  "scores": {
+    "gsm8k strict-match": 0.12,
+    "gsm8k flexible-extract": 0.644
+  }
+}
